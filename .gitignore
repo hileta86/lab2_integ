@@ -6,8 +6,9 @@ __pycache__/
 .ruff_cache/
 data/
 SpeechCommands/
+artifacts/
+metrics/
 results/
 *.pdf
 REPORT.md
-README.md
 scripts/generate_report_pdf.py

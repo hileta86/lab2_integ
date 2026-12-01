@@ -32,7 +32,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--url", default="http://localhost:8000")
     parser.add_argument("--file", default="samples/yes.wav", type=Path)
-    parser.add_argument("--requests", type=int, default=100)
+    parser.add_argument("--n", "--requests", dest="requests", type=int, default=100)
     parser.add_argument("--warmup", type=int, default=10)
     parser.add_argument("--out", type=Path)
     args = parser.parse_args()

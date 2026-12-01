@@ -10,5 +10,7 @@ data/
 SpeechCommands/
 *.ipynb
 .ipynb_checkpoints
-artifacts/
 results/
+metrics/
+*.pdf
+REPORT.md
