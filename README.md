@@ -90,3 +90,9 @@ curl -sf -X POST -F "file=@samples/yes.wav" http://localhost:8000/predict
 | `pull_request` Сѓ `main` | 2 | >= 70% | `model`, `report` + Job Summary | РќС– |
 | `push` Сѓ `main` | 10 | >= 85% | `model`, `report` + Job Summary | РўР°Рє (`sha-<commit>`, `latest`) |
 | `workflow_dispatch` | Р· UI (default `10`) | >= 85% | `model`, `report` + Job Summary | РЇРєС‰Рѕ `push_image=true` |
+
+---
+
+## 5. Захист головної гілки
+
+Для гілки `main` увімкнено обов'язкові перевірки статусу (`lint`, `train`, `verify`) перед злиттям Pull Request.
